@@ -3,12 +3,12 @@ provider "aws" {
 }
 
 resource "aws_instance" "my-instance" {
-  ami           = "your-ami-id"
-  instance_type = "t2.micro"
-  key_name      = "devops-key"
-  security_groups = ["your-sg-id"]
+  ami           = "ami-0e12ffc2dd465f6e4"
+  instance_type = "t3.micro"
+  key_name      = "ter-key"
+  security_groups = ["sg-038c3a8d2a78663ca"]
 
   tags = {
-    Name = "terraform-test"
+    Name = "terraform-keerthana"
   }
 }
