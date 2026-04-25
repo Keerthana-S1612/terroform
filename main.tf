@@ -10,6 +10,6 @@ resource "aws_instance" "my-instance" {
   vpc_security_group_ids = ["sg-038c3a8d2a78663ca"]
 
   tags = {
-    Name = "terraform-keerthana"
+    Name = "terraform-KEERTHAPRIMAHANA"
   }
 }
